@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Albumi: varjo, sivut, kansi, selkä -->
+    <path android:fillColor="#40000000" android:pathData="M36,31h41a4,4 0 0,1 4,4v44a4,4 0 0,1 -4,4h-41z" />
+    <path android:fillColor="#FBF6E9" android:pathData="M34,30h42a3,3 0 0,1 3,3v43a3,3 0 0,1 -3,3h-42z" />
+    <path android:fillColor="#A93226" android:pathData="M33,28h41a3,3 0 0,1 3,3v43a3,3 0 0,1 -3,3h-41a4,4 0 0,1 -4,-4v-41a4,4 0 0,1 4,-4z" />
+    <path android:fillColor="#7B2118" android:pathData="M33,28h3v49h-3a4,4 0 0,1 -4,-4v-41a4,4 0 0,1 4,-4z" />
+    <!-- Valokuva kannessa -->
+    <group android:pivotX="56.5" android:pivotY="52.5" android:rotation="-8">
+        <path android:fillColor="#50000000" android:pathData="M41,40h33v28h-33z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M40,38h33v28h-33z" />
+        <path android:fillColor="#7CC4EE" android:pathData="M43,41h27v20h-27z" />
+        <path android:fillColor="#FFD54A" android:pathData="M61,46.5a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0" />
+        <path android:fillColor="#4E9A47" android:pathData="M43,61v-5l8,-8l8,8l4,-3l7,6v2z" />
+    </group>
+</vector>
