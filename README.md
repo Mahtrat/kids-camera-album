@@ -27,6 +27,13 @@ The newest photos come first. When the camera is disconnected, the album closes 
 
 ![Delete confirmation](docs/images/delete.jpg)
 
+## Install
+
+1. Download the APK from the [latest release](https://github.com/Mahtrat/kids-camera-album/releases/latest) on the tablet.
+2. Open it and allow installation from this source when Android asks.
+
+The app appears as **Valokuva-albumi**.
+
 ## First-time setup (for an adult)
 
 1. Connect the camera or insert the memory card.
@@ -73,3 +80,7 @@ The app is then at `app/build/outputs/apk/debug/app-debug.apk`. Install it with 
 - Cameras that connect only in PTP/MTP mode may not appear. Use the memory card instead.
 
 This is a hobby project and is not affiliated with Kodak or Lenovo.
+
+## License
+
+[MIT](LICENSE)

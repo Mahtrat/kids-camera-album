@@ -59,7 +59,7 @@ Komento: ks. `CLAUDE.md`. Emulaattorissa: kannen avaus, kuva käteen, zoom, pala
 ## 7. Julkaisu
 Julkinen repo: `kids-camera-album`. `README.md` on englanniksi, päivitä se, kun toiminta muuttuu.
 1. `versionCode` ja `versionName` (`app/build.gradle.kts`), versio tähän.
-2. Testit, paketti, asennus. Debug-avain on tämän koneen: toisella koneella tehty paketti ei päivity vanhan päälle.
+2. Testit, paketti, asennus. Julkinen lataus: `gh release create vX.Y kids-camera-album-X.Y.apk` (vain luvalla). Lisenssi MIT. Debug-avain on tämän koneen: toisella koneella tehty paketti ei päivity vanhan päälle.
 
 ## 8. Avoimet ideat
 Kuvan kääntäminen ympäri, piirtäminen taakse, monta kuvaa pöydällä, sovelluksen avautuminen kamerasta.
